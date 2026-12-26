@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 import unittest
 
 from consulting_copilot.triage_history import summarize_triage_history

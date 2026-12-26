@@ -1,7 +1,7 @@
 # AI Consulting Copilot
 
 [![CI](https://github.com/magicyao2028-pixel/ai-consulting-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/magicyao2028-pixel/ai-consulting-copilot/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 > 中文介绍：这是一个面向中小企业 AI 转型场景的“证据驱动决策备忘录”原型。它把同一组受治理的结构化业务证据放入不同的显式阈值方案，展示建议是否随政策假设改变；未核实、过期、未来日期或互相冲突的证据不能被宽松阈值绕过。公开版仅使用合成数据，不调用付费 API，也不声称已经产生真实经营效果。
 
@@ -149,4 +149,4 @@ The three decision metrics require exact explicit units: `monthly_support_volume
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+This project uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). It permits commercial use subject to the exclusions in Section 2, including Anthropic and its affiliates. Redistributors must preserve the required notices and exclusions. Third-party materials retain their own licenses.

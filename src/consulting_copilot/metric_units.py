@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Declared decision units only; no source audit or automatic conversion."""
 from __future__ import annotations
 

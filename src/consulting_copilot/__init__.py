@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Evidence-backed consulting workflow with explicit decision boundaries."""
 
 from .copilot import ConsultingCopilot

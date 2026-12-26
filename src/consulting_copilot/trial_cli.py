@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 from pathlib import Path
 from .trial import write_trial_report
 

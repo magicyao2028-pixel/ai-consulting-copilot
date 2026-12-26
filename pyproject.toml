@@ -8,7 +8,7 @@ version = "1.2.0"
 description = "Offline interview-governance and evidence-backed decision workflow for small-business AI pilots."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "LicenseRef-MITNC-1.0" }
 authors = [{ name = "magicyao2028-pixel" }]
 dependencies = []
 

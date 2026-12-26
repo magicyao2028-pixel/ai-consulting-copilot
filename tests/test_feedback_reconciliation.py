@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 import unittest
 
 from consulting_copilot.feedback_reconciliation import reconcile_feedback_with_triage
